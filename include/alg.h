@@ -1,6 +1,9 @@
-// Copyright 2021 NNTU-CS
+// Copyright 2024 Nazyrov A.A.
+
 #ifndef INCLUDE_ALG_H_
 #define INCLUDE_ALG_H_
+
+#include <cstdint>
 
 uint64_t factorial(uint8_t n);
 
